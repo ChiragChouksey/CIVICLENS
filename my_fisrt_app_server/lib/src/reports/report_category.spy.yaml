@@ -1,0 +1,9 @@
+### Categories of campus issues that can be reported through CivicLens.
+enum: ReportCategory
+values:
+  - infrastructure
+  - cleanliness
+  - facilities
+  - safety
+  - utilities
+  - other

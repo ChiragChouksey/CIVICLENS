@@ -1,0 +1,28 @@
+assistant:
+  - chat:
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+contact:
+  - submitMessage:
+greeting:
+  - hello:
+report:
+  - createReport:
+  - getReports:
+  - getReport:
+  - getMyReports:
+  - getReportStats:
+  - updateReportStatus:

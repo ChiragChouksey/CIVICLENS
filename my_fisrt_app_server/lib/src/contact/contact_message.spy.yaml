@@ -1,0 +1,9 @@
+### A contact form submission sent through the CivicLens website.
+class: ContactMessage
+table: contact_message
+fields:
+  name: String
+  email: String
+  subject: String
+  message: String
+  createdAt: DateTime, default=now

@@ -1,0 +1,5 @@
+### Response returned by the CivicLens Campus Companion endpoint.
+class: AssistantReply
+fields:
+  reply: String
+  providerConfigured: bool

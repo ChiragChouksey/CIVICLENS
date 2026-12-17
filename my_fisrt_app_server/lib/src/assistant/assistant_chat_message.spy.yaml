@@ -1,0 +1,5 @@
+### A single chat message exchanged with the CivicLens Campus Companion.
+class: AssistantChatMessage
+fields:
+  role: String # "user" or "assistant"
+  content: String

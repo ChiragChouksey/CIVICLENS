@@ -1,0 +1,4 @@
+### Raised when report input fails server-side validation.
+exception: ValidationException
+fields:
+  message: String

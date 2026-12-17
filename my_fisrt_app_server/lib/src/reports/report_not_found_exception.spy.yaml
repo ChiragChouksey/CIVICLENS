@@ -1,0 +1,4 @@
+### Raised when a referenced report does not exist.
+exception: ReportNotFoundException
+fields:
+  reportId: int

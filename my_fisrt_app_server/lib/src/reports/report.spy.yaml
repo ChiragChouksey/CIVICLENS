@@ -1,0 +1,18 @@
+### A campus issue report submitted by a student through CivicLens.
+class: Report
+table: report
+fields:
+  title: String
+  description: String
+  category: ReportCategory
+  status: ReportStatus, default=open
+  location: String
+  reporterId: UuidValue?
+  reporterEmail: String?
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  report_status_idx:
+    fields: status
+  report_category_idx:
+    fields: category

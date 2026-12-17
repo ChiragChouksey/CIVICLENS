@@ -1,0 +1,4 @@
+### Raised when a contact form submission fails server-side validation.
+exception: ContactValidationException
+fields:
+  message: String

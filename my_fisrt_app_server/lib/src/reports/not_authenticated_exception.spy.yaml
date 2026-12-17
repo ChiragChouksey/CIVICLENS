@@ -1,0 +1,4 @@
+### Raised when an endpoint requires an authenticated session.
+exception: NotAuthenticatedException
+fields:
+  message: String, default='Authentication required.'

@@ -1,0 +1,5 @@
+### Raised when the caller is authenticated but not allowed to perform the
+### requested action on a report.
+exception: ReportAccessDeniedException
+fields:
+  message: String

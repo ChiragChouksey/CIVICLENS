@@ -1,0 +1,8 @@
+### Aggregate dashboard statistics for campus reports.
+class: ReportStats
+fields:
+  total: int
+  open: int
+  inProgress: int
+  resolved: int
+  byCategory: Map<ReportCategory, int>

@@ -1,0 +1,6 @@
+### Lifecycle status of a campus issue report.
+enum: ReportStatus
+values:
+  - open
+  - inProgress
+  - resolved
